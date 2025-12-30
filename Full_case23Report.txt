@@ -1,0 +1,37 @@
+=======================================================
+          🕵️  CONFIDENTIAL POLICE CASE FILE  🕵️      
+=======================================================
+
+--- 📁 SECTION 1: CRIME DETAILS ---
+   Case ID      : 23
+   Type         : df
+   Description  : fd
+   Location     : dfsd
+   Status       : dfsd
+
+--- 👮 SECTION 2: ASSIGNED OFFICERS ---
+   [Officer ID: 6]
+   Name         : fdsfs
+   Rank         : fsd
+   -----------------------------------
+
+--- 👺 SECTION 3: SUSPECTS LIST ---
+   [Suspect ID: 4]
+   Name         : sdfds
+   Age          : 23
+   Gender       : dfds
+   Address      : fdsf
+   -----------------------------------
+--- 👺 SECTION 3: VICTIM LIST ---
+   [VICTIM ID: 1]
+   Name         : vikram
+   Age          : 12
+   Gender       : male
+   Phone No     : 8925406364
+   Address      : rohini street
+   -----------------------------------
+   (No suspects found)
+
+=======================================================
+   📅 Generated on: Tue Dec 30 16:12:40 IST 2025
+=======================================================
